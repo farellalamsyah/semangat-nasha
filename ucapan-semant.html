@@ -1,0 +1,330 @@
+```html
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Semangat Nasha</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+min-height:100vh;
+background:linear-gradient(135deg,#ff9cc8,#ffd4e8,#fff6fb);
+display:flex;
+justify-content:center;
+align-items:center;
+padding:20px;
+overflow-x:hidden;
+}
+
+.card{
+
+width:800px;
+max-width:95%;
+background:white;
+padding:40px;
+border-radius:25px;
+box-shadow:0 15px 40px rgba(0,0,0,.15);
+text-align:center;
+animation:fade 1s;
+
+}
+
+@keyframes fade{
+from{
+opacity:0;
+transform:translateY(30px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+.avatar{
+font-size:90px;
+animation:float 3s infinite ease-in-out;
+}
+
+@keyframes float{
+
+0%{transform:translateY(0);}
+50%{transform:translateY(-10px);}
+100%{transform:translateY(0);}
+
+}
+
+h1{
+
+color:#ff4f97;
+margin-top:15px;
+
+}
+
+p{
+
+margin-top:20px;
+font-size:18px;
+line-height:1.8;
+color:#555;
+
+}
+
+button{
+
+margin-top:30px;
+padding:15px 30px;
+font-size:17px;
+border:none;
+border-radius:12px;
+background:#ff4f97;
+color:white;
+cursor:pointer;
+transition:.3s;
+
+}
+
+button:hover{
+
+transform:scale(1.05);
+
+}
+
+/* SLIDE KEDUA */
+
+.slide2{
+
+display:none;
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:linear-gradient(135deg,#ff9cc8,#ffd4e8,#fff6fb);
+overflow:auto;
+padding:30px;
+animation:fade .5s;
+text-align:center;
+
+}
+
+.slide2 .isi{
+
+max-width:800px;
+margin:auto;
+background:white;
+padding:30px;
+border-radius:25px;
+box-shadow:0 15px 40px rgba(0,0,0,.15);
+
+}
+
+.slide2 h1{
+
+color:#ff4f97;
+
+}
+
+.slide2 p{
+
+font-size:18px;
+line-height:2;
+color:#555;
+
+}
+
+@media(max-width:768px){
+
+.card{
+
+padding:25px;
+
+}
+
+.avatar{
+
+font-size:70px;
+
+}
+
+h1{
+
+font-size:28px;
+
+}
+
+p{
+
+font-size:16px;
+
+}
+
+button{
+
+width:100%;
+
+}
+
+.slide2{
+
+padding:15px;
+
+}
+
+.slide2 .isi{
+
+padding:20px;
+
+}
+
+.slide2 p{
+
+font-size:16px;
+
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+<div class="avatar">🌸</div>
+
+<h1>Buat Nasha Gembul ❤️</h1>
+
+<p>
+
+Gue cuma mau bilang satu hal...
+
+<br><br>
+
+Gue tahu akhir-akhir ini lo capek banget ngurusin <b>Galaksi</b>.
+
+banyak hal yang harus lo pikirin, banyak tanggung jawab yang mungkin bikin lo capek, baik secara fisik maupun pikiran.
+
+<br><br>
+
+Tapi percaya deh...
+
+semua usaha yang lagi lo lakuin sekarang nggak bakal sia-sia.
+
+</p>
+
+<button onclick="bukaSlide()">
+
+Klik Kalau Lagi Butuh Semangat
+
+</button>
+
+</div>
+
+<!-- SLIDE 2 -->
+
+<div class="slide2" id="slide2">
+
+<div class="isi">
+
+<h1>Semangat Jelekkk 😂❤️</h1>
+
+<p>
+
+Woiii jelekkk...
+
+<br><br>
+
+Gue tahu banget akhir-akhir ini lo lagi capek ngurusin Galaksi.
+
+Rapat terus, revisi terus, mikirin ini itu terus.
+
+Kadang sampai lupa istirahat.
+
+<br><br>
+
+Tapi gue harap lo jangan nyerah ya.
+
+Karena semua usaha yang lagi lo lakuin sekarang bakal jadi cerita yang nanti bisa lo banggain.
+
+<br><br>
+
+Kalau lagi mumet...
+
+Istirahat bentar.
+
+Kalau lagi capek...
+
+Tidur bentar.
+
+Kalau lagi sedih...
+
+Cerita aja.
+
+<br><br>
+
+Jangan terlalu keras sama diri sendiri.
+
+Lo juga manusia yang boleh capek.
+
+<br><br>
+
+Yang penting jangan lupa makan ya gembul wkwkwkwk 😂
+
+<br><br>
+
+Pokoknya...
+
+<b>Semangat terus ya jelekkk ❤️</b>
+
+<br><br>
+
+Gue percaya sama lo.
+
+Lo pasti bisa ngelewatin semuanya dan bikin Galaksi sukses.
+
+<br><br>
+
+
+<button onclick="kembali()">
+
+Balik Lagi 🌷
+
+</button>
+
+</div>
+
+</div>
+
+<script>
+
+function bukaSlide(){
+
+document.querySelector(".card").style.display="none";
+document.getElementById("slide2").style.display="block";
+
+}
+
+function kembali(){
+
+document.querySelector(".card").style.display="block";
+document.getElementById("slide2").style.display="none";
+
+}
+
+</script>
+
+</body>
+</html>
+```
